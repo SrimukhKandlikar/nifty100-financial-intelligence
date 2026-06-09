@@ -1,0 +1,9 @@
+created my first API
+
+✅ /api/companies/
+✅ /api/companies/TCS/
+✅ /api/companies/TCS/financials/
+✅ /api/companies/TCS/ml-score/
+
+use command    python manage.py runserver 
+
